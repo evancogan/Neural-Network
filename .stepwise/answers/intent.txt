@@ -1,0 +1,1 @@
+A neural network written in Java, mostly as practice. It's for me to learn from, as well as show off my hand-coding skills. As such, no AI was used in the making of this
