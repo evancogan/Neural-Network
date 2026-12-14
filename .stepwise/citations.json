@@ -1,0 +1,42 @@
+{
+  "https://www.ibm.com/think/topics/neural-networks": {
+    "title": "What Is a Neural Network? | IBM",
+    "authors": [],
+    "date": "2024-12-02",
+    "site": "",
+    "found": true,
+    "retrieved": "2026-12-09"
+  },
+  "https://news.mit.edu/2017/explained-neural-networks-deep-learning-0414": {
+    "title": "Explained: Neural networks",
+    "authors": [],
+    "date": "",
+    "site": "MIT News | Massachusetts Institute of Technology",
+    "found": true,
+    "retrieved": "2026-12-09"
+  },
+  "https://iamtrask.github.io/2015/07/12/basic-python-network/": {
+    "title": "A Neural Network in 11 lines of Python (Part 1) - i am trask",
+    "authors": [],
+    "date": "",
+    "site": "",
+    "found": true,
+    "retrieved": "2026-12-09",
+    "edited": {
+      "authors": [],
+      "date": "2015-07-12",
+      "title": "A Neural Network in 11 lines of Python (Part 1)",
+      "site": "i am trask"
+    }
+  },
+  "https://www.geeksforgeeks.org/machine-learning/ml-linear-regression/": {
+    "title": "Linear Regression in Machine learning - GeeksforGeeks",
+    "authors": [
+      "GeeksforGeeks"
+    ],
+    "date": "2018-09-13",
+    "site": "GeeksforGeeks",
+    "found": true,
+    "retrieved": "2026-12-09"
+  }
+}
